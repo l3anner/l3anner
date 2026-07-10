@@ -2,7 +2,7 @@
 
 ---
 
-Incoming freshman at UCLA, pre-med. I run environmental-medicine and developmental-biology research — and build the ML tools and voice systems that make the data usable.
+Incoming freshman at UCLA, pre-med. I run environmental-medicine and developmental-biology research — with a focus on data analysis and computational biology.
 
 ---
 
@@ -17,4 +17,4 @@ Currently doing cold outreach to UCSF labs and gearing up for research at UCLA. 
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/bhagirath-reddy-bandigari-b88526281/) · [GitHub](GITHUB-URL) · [X](X-URL) · [Website](WEBSITE-URL) · bandigari47@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bhagirath-reddy-bandigari-b88526281/) · bandigari47@gmail.com · bhagirath.bandigari@ucla.edu
