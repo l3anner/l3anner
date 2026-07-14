@@ -13,7 +13,7 @@ Incoming freshman at UCLA, pre-med. I run environmental-medicine and development
 - 4th Place + "Most Creative" @ Cursor × A16Z Hackathon — Specter, a voice interface layer (Whisper · ElevenLabs · Claude memory pipeline)
 - 2× CERN Beamline for Schools shortlist — 2 of 50 proposals selected from 508 across 72 countries
 
-Currently doing cold outreach to UCSF labs and gearing up for research at UCLA. Interested in the overlap between medicine, environmental science, and ML.
+Gearing up for research at UCLA. Interested in the overlap between medicine, environmental science, and ML.
 
 ---
 
