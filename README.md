@@ -6,10 +6,6 @@ Incoming freshman at UCLA, pre-med. I run environmental-medicine and development
 
 ---
 
-- First-author, peer-reviewed publication in developmental biology — *IJRSI*, DOI: 10.51244/IJRSI.2025.120700093
-- Only high schooler ever invited to present at the National & International Congresses of Developmental Biology — competing alongside PhD candidates and postdocs
-- 2+ years at UCSF / Zuckerberg SF General, Schick Lab — clinical trials, thirdhand-smoke & wildfire PM2.5 research, GCMS analysis pipelines
-- First and only high schooler ever accepted to UC Berkeley STEER
 - 4th Place + "Most Creative" @ Cursor × A16Z Hackathon — Specter, a voice interface layer (Whisper · ElevenLabs · Claude memory pipeline)
 - 2× CERN Beamline for Schools shortlist — 2 of 50 proposals selected from 508 across 72 countries
 
